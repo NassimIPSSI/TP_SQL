@@ -1,1 +1,13 @@
-/Tp_Chinook/data/
+# Données CSV du TP Chinook
+/TP_Chinook/data/
+
+# Cache Python
+__pycache__/
+*.pyc
+
+# Bases de données SQLite
+*.db
+
+# Environnements virtuels Python
+.venv/
+venv/
