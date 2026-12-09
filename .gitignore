@@ -1,5 +1,14 @@
 /TP_Chinook/data/
 
+/TP_KBO/data_echantillon/
+
+__pycache__/
+*.pyc
+
+/TP_KBO/data/
+
+*.db
+
 env/
 venv/
 .venv/
